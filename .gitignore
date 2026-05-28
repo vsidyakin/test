@@ -1,0 +1,17 @@
+# Terraform / Terragrunt
+.terraform/
+.terragrunt-cache/
+terragrunt-debug*.json
+*.tfstate
+*.tfstate.backup
+*.tfvars
+!example.tfvars
+crash.log
+crash.*.log
+
+# OS / editor / tooling
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
